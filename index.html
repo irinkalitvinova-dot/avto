@@ -95,7 +95,9 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0}
 @media(min-width:861px) and (max-height:700px){#sl .try{margin-top:1.2rem;padding-top:1rem}#sl .hero__cta{margin-top:1.1rem}#sl .ph{width:258px}#sl .ph__pic{aspect-ratio:1/.74}#sl .ph__note{margin-top:.6rem}#sl section{padding-block:2.3rem}#sl .works{gap:1rem 1.3rem;margin-top:1.1rem}#sl .works b{margin-top:.4rem;font-size:1.04rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#sl *{transition:none!important}}
 #sl .foot__in,#sl .foot__bottom{max-width:calc(76rem - 2*var(--gut))}
-#sl .hint{margin-top:.7rem;font-size:1rem;line-height:1.45;max-width:36rem}#sl .hint a{color:inherit;font-weight:600;text-underline-offset:3px}
+#sl .hint{margin-top:.7rem;font-size:1rem;line-height:1.45;max-width:36rem}#sl .hero__cta--2{align-items:flex-start;flex-wrap:nowrap}#sl .get{width:21.5rem;flex:none}#sl .get .hint{font-size:.98rem}
+@media(max-width:860px){#sl .hero__cta--2{flex-wrap:wrap;row-gap:1.4rem}#sl .get{width:100%}#sl .get .btn{width:100%}}
+#sl .hint a{color:inherit;font-weight:600;text-underline-offset:3px}
 @media(min-width:861px) and (max-height:700px){#sl .hint{margin-top:.55rem;font-size:.97rem}#sl .hero .in{padding-block:1.1rem}}
 
 #sl .ph{--car:#b3202a}#sl .ph__n{font-size:1.32rem}
@@ -108,7 +110,7 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0}
 #sl .tag{position:absolute;top:7px;padding:.1rem .55rem;border-radius:99px;background:rgb(10 74 63/.88);color:#EAF4F0;font-size:.8rem;font-weight:600;pointer-events:none}
 #sl .works{grid-template-columns:repeat(4,1fr);gap:1.3rem 1.1rem}#sl .works b{font-size:1.04rem}#sl .works span{display:block;font-size:.95rem}
 @media(max-width:860px){#sl .works{grid-template-columns:1fr 1fr;gap:1.2rem .9rem}#sl .works a:nth-child(5){grid-column:auto}}
-@media(min-width:861px) and (max-height:700px){#sl .ph__pic{aspect-ratio:262/190}}
+@media(min-width:861px) and (max-height:700px){#sl .hero__p{font-size:1.09rem;max-width:37rem}#sl .ph__pic{aspect-ratio:262/190}}
 #sl .try{grid-template-columns:minmax(0,1fr) auto;gap:.5rem 1.2rem;max-width:37.5rem}#sl .try label[for]{white-space:nowrap}
 #sl .try fieldset .tips{padding-top:0}
 #sl .tips{display:flex;gap:.45rem}
@@ -179,8 +181,7 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}body{margin:0}
 <div><h1>Сайт для автомастерской</h1>
 <p class="hero__p">Кузовной ремонт, удаление вмятин, детейлинг, автосервис. Клиент видит цены и работы «до и после» и сразу присылает вам фото машины. Макет делаю бесплатно, потом мы его обсуждаем.</p>
 <p class="hero__price">Готовый сайт – от 6&nbsp;000&nbsp;₽</p>
-<div class="hero__cta"><a class="btn btn-s js-tg" href="https://t.me/Irina_Ledi_tg" target="_blank" rel="noopener">Получить макет бесплатно</a><a class="btn btn-l" href="#raboty">Посмотреть работы</a></div>
-<p class="hint">Откроется Telegram, сообщение уже набрано – останется нажать «Отправить». Нет Telegram? <a class="js-wa" href="https://wa.me/436607455001" target="_blank" rel="noopener">Напишите в WhatsApp</a></p>
+<div class="hero__cta hero__cta--2"><div class="get"><a class="btn btn-s js-tg" href="https://t.me/Irina_Ledi_tg" target="_blank" rel="noopener">Получить макет бесплатно</a><p class="hint">Откроется Telegram с готовым сообщением, нажмите «Отправить». Нет Telegram? <a class="js-wa" href="https://wa.me/436607455001" target="_blank" rel="noopener">Напишите в WhatsApp</a></p></div><a class="btn btn-l" href="#raboty">Посмотреть работы</a></div>
 <div class="try"><div><label for="nm">Как называется мастерская?</label><input id="nm" type="text" maxlength="26" autocomplete="off" placeholder="Авто без изъяна"></div>
 <fieldset><legend>Какого цвета машина?</legend><div class="tips">
 <label class="tip" style="--c:#b3202a" title="Красный"><input type="radio" name="ton" value="krasnyj" aria-label="Красный" checked><i><svg viewBox="0 0 96 46" aria-hidden="true"><path d="M5 34Q3 24 12 21L27 18Q36 5 50 5H60Q71 5 79 17L87 20Q93 22 92 34Q92 37 88 37H9Q5 37 5 34Z" fill="var(--c)"/><path d="M33 18Q40 9 49 9H51V18ZM55 9H60Q67 9 73 18H55Z" fill="#14262b"/><path d="M12 25H88" stroke="#fff" stroke-width="2" opacity=".45" stroke-linecap="round"/><path d="M53 20V34M58 24H64" stroke="#000" stroke-width="1.6" opacity=".35" stroke-linecap="round"/><path d="M6 27H11" stroke="#FFE08A" stroke-width="4" stroke-linecap="round"/><g fill="#14262b"><circle cx="25" cy="36" r="8.5"/><circle cx="73" cy="36" r="8.5"/></g><g fill="#dfe6e8"><circle cx="25" cy="36" r="3.8"/><circle cx="73" cy="36" r="3.8"/></g></svg></i></label>
